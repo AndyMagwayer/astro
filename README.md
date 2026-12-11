@@ -12,6 +12,10 @@ npm create astro@latest -- --template basics
 
 ![basics](https://user-images.githubusercontent.com/4677417/186188965-73453154-fdec-4d6b-9c34-cb35c248ae5b.png)
 
+## Where to change the demo
+
+Open [`src/pages/index.astro`](src/pages/index.astro) for the home route and its `TheButton` component slots. Change [`src/assets/components/the-button.astro`](src/assets/components/the-button.astro) for shared button markup; change the route for the examples placed on the page. Use `npm run dev` while editing and `npm run build` to check the generated output.
+
 ## 🚀 Project Structure
 
 Inside of your Astro project, you'll see the following folders and files:
