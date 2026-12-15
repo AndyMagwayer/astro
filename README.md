@@ -1,3 +1,9 @@
+## Verify the production render
+
+The homepage renders `TheButton` through the Astro layout. After touching its markup, run `npm run build` then `npm run preview` and open the homepage to compare it with the dev version. This checks the generated output rather than just hot reload.
+
+**Source to inspect:** [`src/pages/index.astro`](src/pages/index.astro), [`package.json`](package.json).
+
 # Astro Starter Kit: Basics
 
 ```
