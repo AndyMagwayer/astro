@@ -52,3 +52,7 @@ All commands are run from the root of the project, from a terminal:
 ## 👀 Want to learn more?
 
 Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+
+## Trace shared Sass styles
+
+The shared [layout](src/layouts/Layout.astro) imports `src/assets/styles/main.scss`; the [home route](src/pages/index.astro) supplies the rendered content. When a style should affect every page, trace it through the layout’s Sass entry rather than editing the homepage markup.
