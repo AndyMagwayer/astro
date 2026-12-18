@@ -52,3 +52,7 @@ All commands are run from the root of the project, from a terminal:
 ## 👀 Want to learn more?
 
 Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+
+## Distinguish the navbar file from the layout import
+
+[Layout.astro](src/layouts/Layout.astro) points its `Navbar` import at `../components/header.astro`, while [navbar.astro](src/components/navbar.astro) is a separate path. Before editing the navigation, check the layout’s import target rather than assuming that a component’s filename matches the imported binding.
